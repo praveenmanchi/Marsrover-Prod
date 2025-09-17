@@ -1,0 +1,6 @@
+# Azure Functions requirements
+azure-functions
+azure-functions-worker
+fastapi==0.110.1
+httpx==0.25.2
+pydantic>=2.6.4
